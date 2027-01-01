@@ -1,2 +1,5 @@
 # TideOS
-TideOS is a firmware for the flipper zero that is more protective but stills lets you have fun.
+READ ME
+
+
+To install download the tgz file open qflipper on your PC click install from file double click the .TGZ you just downloaded and follow the steps.
